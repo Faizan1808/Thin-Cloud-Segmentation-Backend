@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: thin-cloud-segmentation-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: MODEL_PATH
+        value: model/thin_cloud_segmentation_model.keras
+      - key: CORS_ORIGINS
+        value: https://YOUR-NETLIFY-SITE.netlify.app
+      - key: MAX_UPLOAD_MB
+        value: "100"

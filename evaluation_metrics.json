@@ -1,0 +1,20 @@
+{
+  "dataset": "CloudSEN12+ high-quality p509",
+  "task": "Binary thin-cloud segmentation; original target label 2 is positive",
+  "test_split": "Geographically grouped held-out test ROIs",
+  "epochs": null,
+  "pixel_accuracy": null,
+  "macro_f1": null,
+  "thin_cloud_precision": null,
+  "thin_cloud_recall": null,
+  "thin_cloud_iou": null,
+  "thin_cloud_dice": null,
+  "confusion_matrix": {
+    "labels": ["other_labelled_pixels", "thin_cloud"],
+    "values": [
+      [null, null],
+      [null, null]
+    ]
+  },
+  "note": "Replace null values with actual measured results from the executed Kaggle notebook. Do not use estimates."
+}
