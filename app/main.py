@@ -40,7 +40,7 @@ app.add_middleware(
         "http://localhost:5174",
         "http://127.0.0.1:5173",
         "http://127.0.0.1:5174",
-        "https://thin-cloud-segmentation-backend.onrender.com/"
+        "https://thin-cloud.netlify.app"
     ],
     # allow_origins=origins,
     allow_credentials=False,
