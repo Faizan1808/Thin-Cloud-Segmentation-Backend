@@ -2,19 +2,30 @@
   "dataset": "CloudSEN12+ high-quality p509",
   "task": "Binary thin-cloud segmentation; original target label 2 is positive",
   "test_split": "Geographically grouped held-out test ROIs",
-  "epochs": null,
-  "pixel_accuracy": null,
-  "macro_f1": null,
-  "thin_cloud_precision": null,
-  "thin_cloud_recall": null,
-  "thin_cloud_iou": null,
-  "thin_cloud_dice": null,
+  "model": "U-Net baseline",
+  "threshold": 0.5,
+  "epochs": 2,
+  "pixel_accuracy": 0.808467,
+  "macro_f1": 0.633198,
+  "thin_cloud_precision": 0.274248,
+  "thin_cloud_recall": 0.616618,
+  "thin_cloud_iou": 0.234297,
+  "thin_cloud_dice": 0.379644,
   "confusion_matrix": {
-    "labels": ["other_labelled_pixels", "thin_cloud"],
+    "labels": [
+      "other_labelled_pixels",
+      "thin_cloud"
+    ],
     "values": [
-      [null, null],
-      [null, null]
+      [
+        73714214,
+        15246384
+      ],
+      [
+        3582091,
+        5761311
+      ]
     ]
   },
-  "note": "Replace null values with actual measured results from the executed Kaggle notebook. Do not use estimates."
+  "note": "Measured U-Net results recorded in the executed notebook output. MobileNetV2 comparison is not included because its evaluation cell has no recorded output."
 }
